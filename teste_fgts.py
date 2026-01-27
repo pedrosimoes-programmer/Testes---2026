@@ -11,6 +11,8 @@ pyautogui.click(630, 320, clicks=3)
 
 pyautogui.hotkey('ctrl', 'c')
 
+#volta para o Questor
+
 pyautogui.hotkey('ctrl', 'tab' )
 
 pyautogui.click(1200, 295)
